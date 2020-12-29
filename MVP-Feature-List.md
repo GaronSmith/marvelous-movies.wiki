@@ -5,24 +5,25 @@
 * (not logged in) ability to login/register
 * (not logged in) Table of top/most recent rated movies
 * (logged in) feed of movie mates actions 
+* Users can view a feed of other users actions (watched, wants to watch, partially watched)  on the homepage
 # 3. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating shelves)
-# 4. Blockbuster Shelves
-* Logged in users can create blockbuster shelves
-* Users can view a list other users actions (watched, wants to watch, partially watched)  on the homepage
-* Logged in users can edit existing blockbuster shelves
-# 5. Movie Ratings
-* Logged in users can review movies
-* The average rating is displayed for each movie
-# 6. Dashboard and Profile
-* Users have a public profile of their own blockbuster shelves
-# 7. Individual movie profile
+# 4. Individual movie profile
 * All visitors can view
 * Description of movie
 * Key contributors (director, Starring, etc)
 * Average Rating & reviews 
+# 5 Movie Ratings
+* Users can review movies
+* The average rating is displayed for each movie
+# 5.Blockbuster Shelves
+* Users can create blockbuster shelves
+* Logged in users can edit existing blockbuster shelves
+# 6. Dashboard and Profile
+* Users have a public profile of their own blockbuster shelves
+* Bio
 # 8. Movie Search 
 * By title and by Genre 
 * Search by 'Users watched' 
