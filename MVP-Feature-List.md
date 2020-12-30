@@ -33,7 +33,7 @@
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
-# 9. Movie Search 
+# 9. Bonus - Movie Search 
 * By title and by Genre 
 * Search by 'Users watched' 
 # 10. Bonus - Search Users
