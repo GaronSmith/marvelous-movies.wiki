@@ -24,10 +24,7 @@
 # 7. Dashboard and Profile
 * Users have a public profile of their own blockbuster shelves
 * Bio
-# 8. Movie Search 
-* By title and by Genre 
-* Search by 'Users watched' 
-# 9. Production README
+# 8. Production README
 * Brief explanation of what the app is and does
 * How to start development environment
 * Technologies used
@@ -36,5 +33,8 @@
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+# 9. Movie Search 
+* By title and by Genre 
+* Search by 'Users watched' 
 # 10. Bonus - Search Users
 * Users can search for other users through text to see that user's profile
