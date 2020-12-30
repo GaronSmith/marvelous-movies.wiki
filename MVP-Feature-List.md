@@ -18,10 +18,10 @@
 # 5 Movie Ratings
 * Users can review movies
 * The average rating is displayed for each movie
-# 5.Blockbuster Shelves
+# 6.Blockbuster Shelves
 * Users can create blockbuster shelves
 * Logged in users can edit existing blockbuster shelves
-# 6. Dashboard and Profile
+# 7. Dashboard and Profile
 * Users have a public profile of their own blockbuster shelves
 * Bio
 # 8. Movie Search 
