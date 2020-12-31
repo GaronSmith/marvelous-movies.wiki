@@ -268,14 +268,14 @@ As a user I want to be able to view a page dedicated to a single movie. When I v
   * no limit 
 
 # Create Rating (API)
-* As a user I want to be able to rate a movie on a scale of 1 - 10 any where I see the movie. 
+* As a user I want to be able to rate a movie on a scale of 1 - 5 any where I see the movie. 
 
 
 # Edit Rating (API)
-* As a user who has already rated a movieI want to be able to edit my rating any where I see the movie. 
+* As a user who has already rated a movie I want to be able to edit my rating any where I see the movie. 
 
 # Delete Rating (API)
-* As a user who has already rated a movieI want to be able to delete my rating any where I see the movie. 
+* As a user who has already rated a movie I want to be able to delete my rating any where I see the movie. 
 
 
 
