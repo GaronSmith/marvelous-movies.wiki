@@ -181,6 +181,44 @@
 # Status 
 
 ***
+## As a logged in user I want to be able to see a status of my activity when I am on my home page, so that I will be informed on when I last watched a movie
+
+## Questions
+* How many status options will there be?
+** Possibly 4.
+* What should the different time lengths be?
+** option 1- watched a movie today, option 2- watched a movie within last week, option 3- watched a movie within last month, option 4- longer than a month.
+* What will the route be for my status?
+** at this time i do not think it should be anything more than a div on '/'.
+* Can I interact with my status?
+** At this time, no.
+* Can I see my friends' status?
+** Possibly, as an addition to the activity feed- it can be like a status on slack(next to their name, associated with an emoji).
+
+## Acceptance criteria
+* Given that I am a logged in user
+** When I am on my home page '/'
+** Then I will see my status of activity
+* Given that I have watched a movie today(or had some activity)
+** When I am on my home page
+** Then my status will say - "Movie Medalist" with an associated medal emoji
+* Given that I have watched a movie within the last week (or had some activity)
+** When I am on my home page
+** Then my status will say - "Film Fanatic" with an associated {?} emoji
+* Given that I have watched a movie within the last month (or had some activity)
+** When I am on my home page
+** Then my status will say - "Moderate Movie-er" with an associated {?} emoji
+* Given that I have  not watched a movie within the last month (or had some activity)
+** When I am on my home page
+** Then my status will say - "Fading Film Follower" with an associated {?} emoji
+* Given that I ham a logged in user and i am following friends
+** When I am on my home page
+** Then I will see the status of my friends
+
+
+
+
+
 
 # Movie Profile Page
 
