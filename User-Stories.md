@@ -103,6 +103,8 @@
 * * movie profile routes will follow '/movies/:id' routes 
 * On a movie profile will a logged in user be able to see if it is on his or her blockbuster shelf? 
 * * yes this information will be presented. 
+* On a Movie Profile will a user be able to see the movie poster?
+** yes if it exists in the data base else it will show a 'no Poster Available' poster 
 
 
 
