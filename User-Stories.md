@@ -45,30 +45,32 @@
 * * * Then I will view my current movie watching status
 
 # Signup
-## As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
 ***
+## As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
+
 
 ## Questions
 * How long should the user session last?
 * What information are we collecting from the user?
 * What does the UX look like? What does the form look like? How simple is it?
-* Where should the user be redirected after signup?
-* * User will be redirected back to the homepage with a message, "Thank you for joining the world of Marvelous * * * Movies. Please sign in to access your account."
+* Where should the user be redirected after signup? 
+ * User will be redirected back to the homepage with a message, "Thank you for joining the world of Marvelous 
+ * Movies. Please sign in to access your account."
 * What happens if the user has signed up previously? What makes a user unique?
-* * Email should be what makes user unique.
-* * Show the message, "Sorry, that email address already has an account with us."
+ * Email should be what makes user unique.
+ * Show the message, "Sorry, that email address already has an account with us."
 * What are the password requirements?
-* * At least 8 characters, must include 1 Uppercase, 1 Lowercase, 1 Number
+ * At least 8 characters, must include 1 Uppercase, 1 Lowercase, 1 Number
 * What happens if the user's password isn't strong enough?
-* * Assuming the password and password confirm fields are right above the submit button, stay on same page, show 
-* * the message, "Sorry, the password you entered does not meet our requirements."
+ * Assuming the password and password confirm fields are right above the submit button, 
+ * stay on same page, show the message, "Sorry, the password you entered does not meet our requirements."
 * Are we allowing sign up via OAuth?
-* * Not at this time
+ * Not at this time
 * Do we need a confirmation email? (if email to confirm existence)
-* * No, as email correspondence is out of scope.
+ * No, as email correspondence is out of scope.
 * What routes should we use for sign up?
-* * User will sign up via /signup route 
-* * If sign up successful, user will be redirected to /homepage
+ * User will sign up via /signup route 
+ * If sign up successful, user will be redirected to /homepage
 
 # Acceptance Criteria
 # Log out 
