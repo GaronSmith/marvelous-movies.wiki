@@ -63,15 +63,15 @@
 ## questions
 
 * Will a logged in user be able to use a search feature?
-** Yes they will be able to search by Title and Genre
+* * Yes they will be able to search by Title and Genre
 * Will the search be case sensitive?
-** no the search will be case agnostic. 
+* * no the search will be case agnostic. 
 * Will there be search options presented?
-** Yes as the user inputs search a regex matched limited results will show below.
+* * Yes as the user inputs search a regex matched limited results will show below.
 * Can the user click on the search options?
-** yes this will populate with the rest of the search bar.
+* * yes this will populate with the rest of the search bar.
 * How will the user activate the search?
-** User will click on search button.  
+* * User will click on search button.  
 
 
 
@@ -98,11 +98,11 @@
 
 ## Questions
 * As a logged in user will I be able to read, write reviews on a movie page?
-** Yes a logged in user will be able to read a list of reviews as well as write reviews on a movie page. 
+* * Yes a logged in user will be able to read a list of reviews as well as write reviews on a movie page. 
 * What routes should we use for the movie page?
-** movie profile routes will follow '/movies/:id' routes 
+* * movie profile routes will follow '/movies/:id' routes 
 * On a movie profile will a logged in user be able to see if it is on his or her blockbuster shelf? 
-** yes this information will be presented. 
+* * yes this information will be presented. 
 
 
 
