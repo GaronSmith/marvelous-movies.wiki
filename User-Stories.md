@@ -246,13 +246,36 @@ As a user I want to be able to view a page dedicated to a single movie. When I v
   * yes if it exists in the data base else it will show a 'no Poster Available' poster 
 
 # Follow/unfollow Friend 
-
+* as logged in user I want to be able to follow or unfollow friends so that I can view or not view their actions on their feed 
+## Questions 
+* Can I unfollow someone I do not follow? 
+  * no it will be a toggle of follow or unfollow depending on current relationship status 
+* Is there a limit to the number of people you can follow? 
+  * No 
+* Will I be able to see the unfollow button from the homepage feed of actions? 
+  * no this will only be accessible from the /following route on the user page and the target users personal page with blockbuster shelves
 ****
 
 # Add to blockbuster shelf 
+* As a user I want to be able to add a movie to a particular status's blockbuster shelf where I see a movie. 
+
+## Questions 
+* What does the add to blockbuster action look like?
+  * drop down menu with the possible options 
+* what does a completed action look like? 
+  * the act of clicking on the status. 
+* Is there a limit to the number of movies we can add to our shelves?
+  * no limit 
+
 # Create Rating (API)
+* As a user I want to be able to rate a movie on a scale of 1 - 10 any where I see the movie. 
+
+
 # Edit Rating (API)
+* As a user who has already rated a movieI want to be able to edit my rating any where I see the movie. 
+
 # Delete Rating (API)
+* As a user who has already rated a movieI want to be able to delete my rating any where I see the movie. 
 
 
 
