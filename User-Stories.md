@@ -57,8 +57,23 @@
 *** 
 
 # Search (bonus) 
-
+## As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
 ***
+
+## questions
+
+* Will a logged in user be able to use a search feature?
+** Yes they will be able to search by Title and Genre
+* Will the search be case sensitive?
+** no the search will be case agnostic. 
+* Will there be search options presented?
+** Yes as the user inputs search a regex matched limited results will show below.
+* Can the user click on the search options?
+** yes this will populate with the rest of the search bar.
+* How will the user activate the search?
+** User will click on search button.  
+
+
 
 # Not logged in user homepage  (top and recent reviews) 
 
@@ -73,6 +88,10 @@
 ****
 
 # Status 
+
+# Movie Profile Page
+
+****
 
 
 
