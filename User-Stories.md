@@ -1,9 +1,9 @@
-# Login
+## Login
 
 ***
-## As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+# As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
-## Questions 
+# Questions 
 * Will the user enter a username or an email address to login?
 * * User will login via email and password
 * What routes should we use for login?
@@ -101,15 +101,15 @@
 ## Log Out
 ***
 
-# Demo User
+## Demo User
 
 *** 
 
-# Search (bonus) 
-### As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
+## Search (bonus) 
+# As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
 ***
 
-## questions
+# Questions
 
 * Will a logged in user be able to use a search feature?
 * * Yes they will be able to search by Title and Genre
@@ -124,28 +124,45 @@
 
 
 
-# Not logged in user homepage  (top and recent reviews) 
+## Not logged in user homepage  (top and recent reviews) 
 
 ***
 
-# Create/edit/delete Reviews 
-
+## Create Reviews 
 ***
+# As a logged-in user, I want to create a review via a form on the movie profile page, so that I can tell others my thoughts on that specific movie.
 
-# Follow/unfollow Friend 
+# Questions
+# Acceptance Criteria
+
+## Edit Reviews 
+***
+# As a logged-in user, I want to be able to edit my own reviews that I created.
+
+# Questions
+# Acceptance Criteria
+
+## Delete Reviews 
+***
+# As a logged-in user, I want to be able to delete my own reviews, so that none of the users in Marvelous Movies can see it anymore, including myself.
+
+# Questions
+# Acceptance Criteria
+
+## Follow/unfollow Friend 
 
 ****
 
-# Status 
+## Status 
 
 ***
 
-# Movie Profile Page
+## Movie Profile Page
 
 ****
-### As a user I want to be able to view a page dedicated to a single movie. When I view the page I will be able to view other users reviews and ratings. I want to be able to rate, review, and add to block buster shelf.
+# As a user I want to be able to view a page dedicated to a single movie. When I view the page I will be able to view other users reviews and ratings. I want to be able to rate, review, and add to block buster shelf.
 
-## Questions
+# Questions
 * As a logged in user will I be able to read, write reviews on a movie page?
 * * Yes a logged in user will be able to read a list of reviews as well as write reviews on a movie page. 
 * What routes should we use for the movie page?
