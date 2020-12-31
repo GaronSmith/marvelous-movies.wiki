@@ -57,7 +57,7 @@
 *** 
 
 # Search (bonus) 
-## As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
+### As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
 ***
 
 ## questions
