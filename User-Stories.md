@@ -1,7 +1,7 @@
 ## Login
 
 ***
-# As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+****As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 # Questions 
 1. Will the user enter a username or an email address to login?
