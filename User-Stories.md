@@ -4,22 +4,22 @@
 # As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 # Questions 
-1. Will the user enter a username or an email address to login?
+* Will the user enter a username or an email address to login?
 * * User will login via email and password
-2. What routes should we use for login?
+* What routes should we use for login?
 * * User will login via /login route (maybe form at top page ) 
-3. Where should the user be redirected after login?
+* Where should the user be redirected after login?
 * * User will be redirected to the / homepage
-4. Will we allow OAuth authentication via a third party?
+* Will we allow OAuth authentication via a third party?
 * * Not yet -- maybe in a future story
-5. What happens if the user doesn't exist yet?
+* What happens if the user doesn't exist yet?
 * * Show the message above the login form "Sorry the email or password was incorrect."
-6. What happens if the user enters the wrong password?
+* What happens if the user enters the wrong password?
 * * Show the message above the login form "Sorry the email or password was incorrect."
-7. Should this story include allowing a user to reset their password?
+* Should this story include allowing a user to reset their password?
 * * no as email correspondence is out of scope. 
-8. Should logging in use session-based or use token-based authentication?
-* This application will use session-based
+* Should logging in use session-based or use token-based authentication?
+* * This application will use session-based
 
 # Acceptance Criteria
 
@@ -95,14 +95,14 @@
 * * When I refresh the homepage at / route
 * * Then, I will still be logged in
 
-## Log Out
+# Log Out
 ***
 
-## Demo User
+# Demo User
 
 *** 
 
-## Search (bonus) 
+# Search (bonus) 
 # As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
 ***
 
@@ -131,12 +131,12 @@
 
 # Questions
 * Is there a limit to how many reviews can be made in a certain time frame?
-> As long as a user has a status of watched for that movie, they can 
-> review any amount
+* * As long as a user has a status of watched for that movie, they can 
+* * review any amount
 * Is there a character limit for each review?
-> Yes, 1000(?)
+* * Yes, 1000(?)
 * Is there a limit to how many reviews can be made on one movie by the same user?
-> Yes, one review per user, per movie
+* * Yes, one review per user, per movie
 
 # Acceptance Criteria
 
@@ -146,11 +146,11 @@
 
 # Questions
 * Is there a limit to how many reviews can be edited in a certain time frame?
-> As long as a user has a review they made, any amount
+* * As long as a user has a review they made, any amount
 * Is there a character limit for each review?
-> Yes, 1000(?)
+* * Yes, 1000(?)
 * Is there a limit to how many reviews can be edited on one movie by the same user?
-> No
+* * No
 
 # Acceptance Criteria
 
@@ -160,9 +160,9 @@
 
 # Questions
 * Is there a limit to how many reviews can be deleted in a certain time frame?
-> As long as a user has reviews, any amount
+* * As long as a user has reviews, any amount
 * Is there a limit to how many reviews can be deleted by the same user?
-> No
+* * No
 # Acceptance Criteria
 
 # Follow/unfollow Friend 
