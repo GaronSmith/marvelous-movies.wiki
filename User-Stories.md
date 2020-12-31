@@ -44,12 +44,12 @@
 * * * Then I will view the most recent added movie to each of my blockbuster shelves 
 * * * Then I will view my current movie watching status
 
-# Signup
+## Signup
 ***
-## As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
+# As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
 
 
-## Questions
+# Questions
 * How long should the user session last?
 * * Until the user closes out their browser or logs out
 * What information are we collecting from the user?
@@ -62,10 +62,10 @@
 * * User will be redirected back to the homepage with a message, "Thank you for joining the world of Marvelous 
 * * Movies. Please sign in to access your account."
 * What happens if the user has signed up previously? What makes a user unique?
-* * Email should be what makes user unique.
-* * Show the message, "Sorry, that email address already has an account with us."
+* * Email and username should be what makes user unique.
+* * Show the message, "Sorry, that email address or username already exists."
 * What are the password requirements?
-* * At least 8 characters, must include 1 Uppercase, 1 Lowercase, 1 Number
+* * At least 6 characters, must include 1 Uppercase, 1 Lowercase, 1 Number
 * What happens if the user's password isn't strong enough?
 * * Assuming the password and password confirm fields are right above the submit button, 
 * * stay on same page, show the message, "Sorry, the password you entered does not meet our requirements."
@@ -78,8 +78,27 @@
 * * If sign up successful, user will be redirected to /homepage
 
 # Acceptance Criteria
-# Log out 
+* Given that I'm a user who has not yet signed up and 
+* * When I'm on the /signup route
+* * Then there will be a signup form with username, email, and password field 
+* * and a "Sign Up" button to submit the form (bio, first name, last name??)
+* When I try to fill out the form with an email or username that already exists 
+* with a valid password and press Enter or the "Sign Up" button
+* * Then, at the top of the form, I will see a red message "Sorry, that email address 
+* * or username already exists."
+* When I try to fill out the form with a password shorter than 6 characters and/or missing 
+* the specific character requirements
+* * Then, at the top of the form, I will see a red message "Sorry, password must be at least
+* * 6 characters long and contain one of each of the following characters: uppercase, 
+* * lowercase, number."
+* When I try to fill out the form with a valid email, username, and password and press
+* Enter or the "Sign Up" button
+* * Then, I will be redirected to the homepage at / route
+* Given that I am a user that just signed up
+* * When I refresh the homepage at / route
+* * Then, I will still be logged in
 
+## Log Out
 ***
 
 # Demo User
