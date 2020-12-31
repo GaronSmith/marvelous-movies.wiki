@@ -1,0 +1,83 @@
+# Login
+
+***
+## As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+
+## Questions 
+* Will the user enter a username or an email address to login?
+* * User will login via email and password
+* What routes should we use for login?
+* * User will login via /login route (maybe form at top page ) 
+* Where should the user be redirected after login?
+* * User will be redirected to the / homepage
+* Will we allow OAuth authentication via a third party?
+* * Not yet -- maybe in a future story
+* What happens if the user doesn't exist yet?
+* * Show the message above the login form "Sorry the email or password was incorrect."
+* What happens if the user enters the wrong password?
+* * Show the message above the login form "Sorry the email or password was incorrect."
+* Should this story include allowing a user to reset their password?
+* * no as email correspondence is out of scope. 
+* Should logging in use session-based or use token-based authentication?
+* This application will use session-based
+
+# Acceptance Criteria
+
+***
+
+* Given that I'm a logged-out user and
+* * When I'm on the /login route
+* * * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+* * When I am on the / homepage
+* * * Then there will be the most recently review movies and top rated
+* When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+* * Then at the top of the form, I will see a red message "Sorry the email or password was incorrect."
+* When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+* * Then at the top of the form, I will see a red message "Sorry the email or password was incorrect."
+* When I try to fill out the form with a valid email and password and press Enter or press the "Login" button
+* * Then I will be redirected to the homepage at the / route.
+* Given that I am a logged-in user
+* * When I refresh the homepage at the / route
+* * * Then I will still be logged in
+* * When I view my homepage
+* * * Then I will view the most recent actions of my followed friends
+* * * Then I will view the most recent added movie to each of my blockbuster shelves 
+* * * Then I will view my current movie watching status
+
+# Signup
+
+***
+
+# Log out 
+
+***
+
+# Demo User
+
+*** 
+
+# Search (bonus) 
+
+***
+
+# Not logged in user homepage  (top and recent reviews) 
+
+***
+
+# Create/edit/delete Reviews 
+
+***
+
+# Follow/unfollow Friend 
+
+****
+
+# Status 
+
+
+
+
+
+
+
+
