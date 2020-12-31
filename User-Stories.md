@@ -5,11 +5,11 @@
 
 # Questions 
 1. Will the user enter a username or an email address to login?
-* User will login via email and password
+* * User will login via email and password
 2. What routes should we use for login?
-* User will login via /login route (maybe form at top page ) 
+* * User will login via /login route (maybe form at top page ) 
 3. Where should the user be redirected after login?
-* User will be redirected to the / homepage
+* * User will be redirected to the / homepage
 4. Will we allow OAuth authentication via a third party?
 * * Not yet -- maybe in a future story
 5. What happens if the user doesn't exist yet?
@@ -45,7 +45,6 @@
 ## Sign-Up
 ***
 # As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
-
 
 # Questions
 * How long should the user session last?
@@ -122,40 +121,59 @@
 
 
 
-## Not logged in user homepage  (top and recent reviews) 
+# Not logged in user homepage  (top and recent reviews) 
 
 ***
 
-## Create Reviews 
+# Create Reviews 
 ***
 # As a logged-in user, I want to create a review via a form on the movie profile page, so that I can tell others my thoughts on that specific movie.
 
 # Questions
+* Is there a limit to how many reviews can be made in a certain time frame?
+> As long as a user has a status of watched for that movie, they can 
+> review any amount
+* Is there a character limit for each review?
+> Yes, 1000(?)
+* Is there a limit to how many reviews can be made on one movie by the same user?
+> Yes, one review per user, per movie
+
 # Acceptance Criteria
 
-## Edit Reviews 
+# Edit Reviews 
 ***
-# As a logged-in user, I want to be able to edit my own reviews that I created.
+# As a logged-in user, I want to be able to edit my own reviews that I created, so that I can show others that I changed my thoughts on this specific movie.
 
 # Questions
+* Is there a limit to how many reviews can be edited in a certain time frame?
+> As long as a user has a review they made, any amount
+* Is there a character limit for each review?
+> Yes, 1000(?)
+* Is there a limit to how many reviews can be edited on one movie by the same user?
+> No
+
 # Acceptance Criteria
 
-## Delete Reviews 
+# Delete Reviews 
 ***
 # As a logged-in user, I want to be able to delete my own reviews, so that none of the users in Marvelous Movies can see it anymore, including myself.
 
 # Questions
+* Is there a limit to how many reviews can be deleted in a certain time frame?
+> As long as a user has reviews, any amount
+* Is there a limit to how many reviews can be deleted by the same user?
+> No
 # Acceptance Criteria
 
-## Follow/unfollow Friend 
+# Follow/unfollow Friend 
 
 ****
 
-## Status 
+# Status 
 
 ***
 
-## Movie Profile Page
+# Movie Profile Page
 
 ****
 # As a user I want to be able to view a page dedicated to a single movie. When I view the page I will be able to view other users reviews and ratings. I want to be able to rate, review, and add to block buster shelf.
