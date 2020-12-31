@@ -1,31 +1,31 @@
 ## Login
 
 ***
-# As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+## As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 # Questions 
 * Will the user enter a username or an email address to login?
-* * User will login via email and password
+   * User will login via email and password
 * What routes should we use for login?
-* * User will login via /login route (maybe form at top page ) 
+   * User will login via /login route (maybe form at top page ) 
 * Where should the user be redirected after login?
-* * User will be redirected to the / homepage
+   * User will be redirected to the / homepage
 * Will we allow OAuth authentication via a third party?
-* * Not yet -- maybe in a future story
+  * Not yet -- maybe in a future story
 * What happens if the user doesn't exist yet?
-* * Show the message above the login form "Sorry the email or password was incorrect."
+   * Show the message above the login form "Sorry the email or password was incorrect."
 * What happens if the user enters the wrong password?
-* * Show the message above the login form "Sorry the email or password was incorrect."
+  * Show the message above the login form "Sorry the email or password was incorrect."
 * Should this story include allowing a user to reset their password?
-* * no as email correspondence is out of scope. 
+  * no as email correspondence is out of scope. 
 * Should logging in use session-based or use token-based authentication?
-* * This application will use session-based
+  * This application will use session-based authentication. 
 
 # Acceptance Criteria
 
 * Given that I'm a logged-out user and
-* * When I'm on the /login route
-* * * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+   * When I'm on the /login route
+   * Then there will be a login form with an email and password field and a "Login" button to submit the form.
 * * When I am on the / homepage
 * * * Then there will be the most recently review movies and top rated
 * When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
@@ -100,8 +100,7 @@
 # As a user, I want to be able to log out of my account at my leisure. When I click the "Logout" button/link on the navigation bar, I want to be able to hide my account information from the rest of the users on this device.
 
 # Questions
-* Will the user have access to the logout button on each page or just on their 
-* profile or homepage?
+* Will the user have access to the logout button on each page or just on their profile or homepage?
 * What routes should we use for logout?
 * Where should the user be redirected after signup?
 
@@ -109,10 +108,19 @@
 
 # Demo User
 
+#### As a first time user who wants to demo Marvelous Movies,I would like to peruse the site with a demo user login via a single button click on the login and 
+signup form, so that I can access Marvelous movies without creating a new account.
+# Demo User Questions
+* Will the user use an email address or username to login?
+  * The user will login with the username demouser@demo.com and the password "password"
+* What will the  demo user have access to?
+  * The demo user will have access to the list of movies, and some reviews of the movies
+
+
 *** 
 
 # Search (bonus) 
-# As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Title brief description and current average rating. When I click I want to be brought to the movie profile page.  
+# As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Titles brief description and current average rating. When I click on the result,I want to be brought to the movie profile page.  
 ***
 
 # Questions
