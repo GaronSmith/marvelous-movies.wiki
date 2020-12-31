@@ -53,7 +53,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 * Will we confirm their password during signup?
   * Yes
 * What does the UX look like? What does the form look like? How simple is it?
-  * UX should be a  simple and not complicated, form
+  * UX should be simple and not complicated
 * Where should the user be redirected after signup? 
   * User will be redirected back to the homepage with a message, "Thank you for joining the world of Marvelous  Movies. Please sign in to access your account."
 * What happens if the user has signed up previously? What makes a user unique? 
