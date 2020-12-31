@@ -1,6 +1,6 @@
 # Login
 ***
-#### As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 # Questions 
 * Will the user enter a username or an email address to login?
@@ -43,7 +43,7 @@
 
 # Sign-Up
 ***
-#### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
+ As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
 
 # Questions
 * How long should the user session last?
@@ -62,7 +62,7 @@
 * What are the password requirements?
   * At least 6 characters, must include 1 Uppercase, 1 Lowercase, 1 Number
 * What happens if the user's password isn't strong enough?
-  * Assuming the password and password confirm fields are right above the submit button, stay on the same page,and show the message, "Sorry, the password you entered does not meet our requirements."
+  * Assuming the password and password confirm fields are right above the submit button, stay on the same page, and show the message, "Sorry, the password you entered does not meet our requirements."
 * Are we allowing sign up via OAuth?
   * Not at this time
 * Do we need a confirmation email? 
@@ -86,7 +86,7 @@
 
 # Log Out
 ***
-#### As a user, I want to be able to log out of my account at my leisure. When I click the "Logout" button/link on the navigation bar, I want to be able to hide my account information from the rest of the users on this device.
+As a user, I want to be able to log out of my account at my leisure. When I click the "Logout" button/link on the navigation bar, I want to be able to hide my account information from the rest of the users on this device.
 
 # Questions
 * Will the user have access to the logout button on each page or just on their profile or homepage?
@@ -97,7 +97,7 @@
 
 # Demo User
 
-#### As a first time user who wants to demo Marvelous Movies,I would like to peruse the site with a demo user login via a single button click on the login and 
+As a first time user who wants to demo Marvelous Movies,I would like to peruse the site with a demo user login via a single button click on the login and 
 signup form, so that I can access Marvelous movies without creating a new account.
 # Demo User Questions
 * Will the user use an email address or username to login?
@@ -109,7 +109,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 *** 
 
 # Search (bonus) 
-#### As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Titles brief description and current average rating. When I click on the result,I want to be brought to the movie profile page.  
+As a user I want to be able to search for a movie by title or genre. When I search for a movie I want to be able to see the Titles brief description and current average rating. When I click on the result,I want to be brought to the movie profile page.  
 ***
 
 # Questions
@@ -129,7 +129,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 
 # Not logged in user homepage  (top and recent reviews) 
 ***
-#### As a not logged in user on the homepage, I want to see movies, so that i can be inspired to watch/sign up.
+As a not logged in user on the homepage, I want to see movies, so that i can be inspired to watch/sign up.
 
 ## Questions
 * what will the user be able to see?
@@ -148,7 +148,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 
 # Create Reviews 
 ***
-#### As a logged-in user, I want to create a review via a form on the movie profile page, so that I can tell others my thoughts on that specific movie.
+As a logged-in user, I want to create a review via a form on the movie profile page, so that I can tell others my thoughts on that specific movie.
 
 # Questions
 * Is there a limit to how many reviews can be made in a certain time frame?
@@ -162,7 +162,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 
 # Edit Reviews 
 ***
-#### As a logged-in user, I want to be able to edit my own reviews that I created, so that I can show others that I changed my thoughts on this specific movie.
+As a logged-in user, I want to be able to edit my own reviews that I created, so that I can show others that I changed my thoughts on this specific movie.
 
 # Questions
 * Is there a limit to how many reviews can be edited in a certain time frame?
@@ -176,7 +176,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 
 # Delete Reviews 
 ***
-#### As a logged-in user, I want to be able to delete my own reviews, so that none of the users in Marvelous Movies can see it anymore, including myself.
+As a logged-in user, I want to be able to delete my own reviews, so that none of the users in Marvelous Movies can see it anymore, including myself.
 
 # Questions
 * Is there a limit to how many reviews can be deleted in a certain time frame?
@@ -192,7 +192,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 # Status 
 
 ***
-#### As a logged in user I want to be able to see a status of my activity when I am on my home page, so that I will be informed on when I last watched a movie
+As a logged in user I want to be able to see a status of my activity when I am on my home page, so that I will be informed on when I last watched a movie
 
 ## Questions
 * How many status options will there be?
@@ -234,7 +234,7 @@ signup form, so that I can access Marvelous movies without creating a new accoun
 # Movie Profile Page
 
 ****
-#### As a user I want to be able to view a page dedicated to a single movie. When I view the page I will be able to view other users reviews and ratings. I want to be able to rate, review, and add to block buster shelf.
+As a user I want to be able to view a page dedicated to a single movie. When I view the page I will be able to view other users reviews and ratings. I want to be able to rate, review, and add to block buster shelf.
 
 # Questions
 * As a logged in user will I be able to read, write reviews on a movie page?
