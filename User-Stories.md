@@ -188,10 +188,6 @@ As a logged-in user, I want to be able to delete my own reviews, so that none of
   * No
 # Acceptance Criteria
 
-# Follow/unfollow Friend 
-
-****
-
 # Status 
 
 ***
@@ -249,7 +245,14 @@ As a user I want to be able to view a page dedicated to a single movie. When I v
 * On a Movie Profile will a user be able to see the movie poster?
   * yes if it exists in the data base else it will show a 'no Poster Available' poster 
 
+# Follow/unfollow Friend 
 
+****
+
+# Add to blockbuster shelf 
+# Create Rating (API)
+# Edit Rating (API)
+# Delete Rating (API)
 
 
 
