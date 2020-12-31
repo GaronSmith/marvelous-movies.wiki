@@ -89,10 +89,20 @@
 
 # Status 
 
+***
+
 # Movie Profile Page
 
 ****
+### As a user I want to be able to view a page dedicated to a single movie. When I view the page I will be able to view other users reviews and ratings. I want to be able to rate, review, and add to block buster shelf.
 
+## Questions
+* As a logged in user will I be able to read, write reviews on a movie page?
+** Yes a logged in user will be able to read a list of reviews as well as write reviews on a movie page. 
+* What routes should we use for the movie page?
+** movie profile routes will follow '/movies/:id' routes 
+* On a movie profile will a logged in user be able to see if it is on his or her blockbuster shelf? 
+** yes this information will be presented. 
 
 
 
