@@ -45,7 +45,7 @@
 * * * Then I will view my current movie watching status
 
 # Signup
-
+## As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
 ***
 
 # Log out 
