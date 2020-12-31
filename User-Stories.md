@@ -131,8 +131,23 @@
 
 
 # Not logged in user homepage  (top and recent reviews) 
-
 ***
+## As a not logged in user on the homepage, I want to see movies, so that i can be inspired to watch/sign up.
+
+## Questions
+* what will the user be able to see?
+** most recently interacted with movies, top rated movies, sign in/sign up
+* Will the user be able to sign up
+** Yes using a first name, last name, email and password via a link at the top of the page
+* If the user exists but is not signed in, what will happen
+** The site will have no way to identify the user until they sign in- which is a form at the top of the page
+* Will the user be able to interact with the movies
+** no, if they click it will redirect to the login page with the message "please sign in to {activity} with this film"
+
+## Acceptance Criteria
+* Given that I am a not logged in user
+** When I am on the homepage
+** Then I will see a shelf with top rate movies and a shelf with most recently interacted with movies- as well as sign in/sign up
 
 # Create Reviews 
 ***
