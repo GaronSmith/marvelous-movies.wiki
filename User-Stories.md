@@ -1,15 +1,15 @@
 ## Login
 
 ***
-****As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+# As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 # Questions 
 1. Will the user enter a username or an email address to login?
-* * User will login via email and password
+* User will login via email and password
 2. What routes should we use for login?
-* * User will login via /login route (maybe form at top page ) 
+* User will login via /login route (maybe form at top page ) 
 3. Where should the user be redirected after login?
-* * User will be redirected to the / homepage
+* User will be redirected to the / homepage
 4. Will we allow OAuth authentication via a third party?
 * * Not yet -- maybe in a future story
 5. What happens if the user doesn't exist yet?
