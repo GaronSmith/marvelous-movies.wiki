@@ -54,6 +54,8 @@
 * * Until the user closes out their browser or logs out
 * What information are we collecting from the user?
 * * Username, First Name, Last Name, Email Address, Bio, Password
+* Will we confirm their password during signup?
+* * Yes
 * What does the UX look like? What does the form look like? How simple is it?
 * * UX should be simple and not complicated, form - ...
 * Where should the user be redirected after signup? 
