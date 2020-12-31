@@ -4,26 +4,24 @@
 # As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 # Questions 
-* Will the user enter a username or an email address to login?
+1. Will the user enter a username or an email address to login?
 * * User will login via email and password
-* What routes should we use for login?
+2. What routes should we use for login?
 * * User will login via /login route (maybe form at top page ) 
-* Where should the user be redirected after login?
+3. Where should the user be redirected after login?
 * * User will be redirected to the / homepage
-* Will we allow OAuth authentication via a third party?
+4. Will we allow OAuth authentication via a third party?
 * * Not yet -- maybe in a future story
-* What happens if the user doesn't exist yet?
+5. What happens if the user doesn't exist yet?
 * * Show the message above the login form "Sorry the email or password was incorrect."
-* What happens if the user enters the wrong password?
+6. What happens if the user enters the wrong password?
 * * Show the message above the login form "Sorry the email or password was incorrect."
-* Should this story include allowing a user to reset their password?
+7. Should this story include allowing a user to reset their password?
 * * no as email correspondence is out of scope. 
-* Should logging in use session-based or use token-based authentication?
+8. Should logging in use session-based or use token-based authentication?
 * This application will use session-based
 
 # Acceptance Criteria
-
-***
 
 * Given that I'm a logged-out user and
 * * When I'm on the /login route
@@ -44,7 +42,7 @@
 * * * Then I will view the most recent added movie to each of my blockbuster shelves 
 * * * Then I will view my current movie watching status
 
-## Signup
+## Sign-Up
 ***
 # As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
 
