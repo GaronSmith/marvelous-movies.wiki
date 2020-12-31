@@ -1,15 +1,15 @@
  #  Users
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
-| userName       | string    | not null,unique       |
-| firstName      | string    | not null              |
-| lastName       | string    | not null              |
-| email          | string    | not null              |
-| bio            | string    |                       |
-| hashedPassword | string    | not null              |
-| createdAt      | DATETIME  | not null              |
-| updatedAt      | DATETIME  | not null              |
+|id              | integer   | not null, primary key |
+|userName        | string    | not null,unique       |
+|firstName       | string    | not null              |
+|lastName        | string    | not null              |
+|email           | string    | not null              |
+|bio             | string    |                       |
+|hashedPassword  | string    | not null              |
+|createdAt       | DATETIME  | not null              |
+|updatedAt       | DATETIME  | not null              |
 
 * unique index on username
 * Sequelize belongsToMany Movies through BlockBusterShelves association
@@ -25,10 +25,13 @@
 | id          | integer   | not null, primary key |
 | genre       | string    | not null              |
 | title       | string    | not null              |
-| director    | string    | not null              |
+| releaseDate | DATETIME  | not null              |
 | description | text      | not null              |
-| createdAt   | datetime  | not null              |
-| updatedAt   | datetime  | not null              |
+| imgPath     |string     | not null              |
+| vote rating | float     | not null              |
+| vote count  | integer   | not null              |
+| createdAt   | DATETIME  | not null              |
+| updatedAt   | DATETIME  | not null              |
 
 * Sequelize hasMany Reviews association
 * Sequelize belongsToMany Users through BlockBusterShelves association
