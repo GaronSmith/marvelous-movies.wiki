@@ -78,10 +78,10 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 * When I try to fill out the form with an email or username that already exists with a valid password and press Enter or the "Sign Up" button
   * Then, at the top of the form, I will see a red message "Sorry, that email address or username already exists."
 * When I try to fill out the form with a password shorter than 6 characters and/or missing the specific character requirements
-  * Then, at the top of the form, I will see a red message "Sorry, password must be at least 6 characters long and contain one of each of the following characters: uppercase,lowercase, number."
+  * Then, at the top of the form, I will see a red message "Sorry, password must be at least 6 characters long and contain one of each of the following characters: uppercase, lowercase, number."
 * When I try to fill out the form with a valid email, username, and password and press Enter or the "Sign Up" button
   * Then, I will be redirected to the homepage at / route
-* Given that I am a user that just signed up,when I refresh the homepage at / route
+* Given that I am a user that just signed up, when I refresh the homepage at / route
   * Then, I will still be logged in
 
 # Log Out
@@ -90,9 +90,11 @@ As a user, I want to be able to log out of my account at my leisure. When I clic
 
 # Questions
 * Will the user have access to the logout button on each page or just on their profile or homepage?
+* * 
 * What routes should we use for logout?
-* Where should the user be redirected after signup?
-
+* * /logout
+* Where should the user be redirected after logging out?
+* * 
 # Acceptance Criteria
 
 # Demo User
