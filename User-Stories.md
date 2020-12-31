@@ -42,7 +42,7 @@
 * * * Then I will view the most recent added movie to each of my blockbuster shelves 
 * * * Then I will view my current movie watching status
 
-## Sign-Up
+# Sign-Up
 ***
 # As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this marvelous website.
 
@@ -97,6 +97,15 @@
 
 # Log Out
 ***
+# As a user, I want to be able to log out of my account at my leisure. When I click the "Logout" button/link on the navigation bar, I want to be able to hide my account information from the rest of the users on this device.
+
+# Questions
+* Will the user have access to the logout button on each page or just on their 
+* profile or homepage?
+* What routes should we use for logout?
+* Where should the user be redirected after signup?
+
+# Acceptance Criteria
 
 # Demo User
 
