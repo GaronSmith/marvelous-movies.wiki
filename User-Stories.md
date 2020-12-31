@@ -90,11 +90,12 @@ As a user, I want to be able to log out of my account at my leisure. When I clic
 
 # Questions
 * Will the user have access to the logout button on each page or just on their profile or homepage?
-* * 
+* * Possibly a dropdown on profile/dashboard and homepage
 * What routes should we use for logout?
 * * /logout
 * Where should the user be redirected after logging out?
-* * 
+* * User should be redirected to the /homepage
+
 # Acceptance Criteria
 
 # Demo User
