@@ -2,18 +2,24 @@
 
 ## Resources:
 
-* Blockbuster shelf
+* Users
 * Movies
 * Reviews
+* Ratings(working on)
+* Actions(not started)[things like 'want to read' and 'watched']
 
 
 ## Users
 ### Endpoints for the Users resource:
 
-* Log In - POST /api/login
-* Sign Up - POST /api/users
-* Log Out - DELETE /api/logout
-* Retrieve Single User - GET /api/users/:id
+* Log In 
+** POST /api/login
+* Sign Up 
+** POST /api/users
+* Log Out 
+** DELETE /api/logout
+* Retrieve Single User 
+** GET /api/users/:id
 
 #Log In
 
@@ -129,7 +135,8 @@ Returns a movie object if successful, and returns an error otherwise.
 
 ***
 
-# Reviews Endpoints for the Reviews resource:
+# Reviews 
+## Endpoints for the Reviews resource:
 
 * Review a  movie 
 
