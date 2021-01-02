@@ -19,7 +19,7 @@
 
 ###Logs in an existing user
 
-*POST /api/login 
+* POST /api/login 
 
 ### Body Parameters 
 
@@ -59,7 +59,7 @@ Returns a current user object if successful and sets an HTTP-only auth cookie, a
 
 ## Logs out the current user, requires authentication with a cookie
 
-*DELETE /api/logout 
+* DELETE /api/logout 
 
 ### Returns 
 
@@ -67,7 +67,7 @@ Returns a success message and remove the HTTP-only auth cookie if successful, an
 
 # Retrieve Single User 
 
-*GET /api/users/:id 
+* GET /api/users/:id 
 
 ### Path Parameters 
 
@@ -83,13 +83,13 @@ Returns a user object if successful, and returns an error otherwise.
 
 # Movie Endpoints:
 
-*Retrieve All Movies 
+* Retrieve All Movies 
 
-**GET /api/movies
+** GET /api/movies
 
 * Retrieve a Single Movie
 
-**GET /api/movies/:id 
+** GET /api/movies/:id 
 
 # Retrieve All Movies
 
@@ -115,7 +115,7 @@ Returns an array of movies objects if successful, and returns an error otherwise
 
 ## Retrieves a single movie with the specified id
 
-*GET /api/movies/:id 
+* GET /api/movies/:id 
 
 ### Path Parameters 
 
@@ -131,11 +131,11 @@ Returns a movie object if successful, and returns an error otherwise.
 
 # Reviews Endpoints for the Reviews resource:
 
-*Review a  movie 
+* Review a  movie 
 
-**POST /api/movies/:id/reviews
+** POST /api/movies/:id/reviews
 
-*Remove review -
+* Remove review -
 
 ** DELETE /api/movies/:id/reviews
 
@@ -155,7 +155,7 @@ Returns the movie review as a movie object with the review key set to the value 
 
 # Delete review
 
-*DELETE /api/movies/:id/reviews
+* DELETE /api/movies/:id/reviews
 
 ### Path Parameters
 
