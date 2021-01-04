@@ -97,6 +97,12 @@ As a user, I want to be able to log out of my account at my leisure. When I clic
 * * User should be redirected to the /homepage
 
 # Acceptance Criteria
+* Given that I'm a user who is currently logged in
+  * When I'm on the / homepage route
+  * Then there will be a Logout button/link on the navigation bar that I can click at my leisure, so I will be able to hide my account 
+    information
+* Given that I am a user that is logged in, when I click the Logout button/link
+  * Then, I will be redirected to the /homepage and my account information will be hidden
 
 # Demo User
 
@@ -221,14 +227,9 @@ As a logged in user I want to be able to see a status of my activity when I am o
 * Given that I have  not watched a movie within the last month (or had some activity)
   * When I am on my home page
   * Then my status will say - "Fading Film Follower" with an associated {?} emoji
-* Given that I ham a logged in user and i am following friends
+* Given that I ham a logged in user and I am following friends
   * When I am on my home page
   * Then I will see the status of my friends
-
-
-
-
-
 
 # Movie Profile Page
 
